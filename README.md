@@ -4,19 +4,16 @@ Site do projeto de extensão **Conecta IFSP Guarulhos: Aproximação Comunitári
 
 O projeto fortalece a relação entre o campus e a comunidade: divulga a instituição, escuta a sociedade, identifica demandas e desenvolve ações extensionistas para atendê-las. O [resumo completo](docs/resumo.md) está em `docs/`.
 
-**Endereço:** https://g02.extencom.gru.br/
+**Endereço:** https://g04.extencom.gru.br/
 
 ## Integrantes
 
-- Alissa Uehara
-- Fernando Ryuiti Ikeda
-- Gabriel Angeli
-- Gabriel Henrique Araujo dos Santos
-- Guilherme Estevam de Lima
-- Isabelly Victória
-- João Damitto
-- Nicolas Turci Dias
-- Raquel de Oliveira Ferraz
+- Igor Vidal
+- Júlia Gomes
+- Daniel Marques
+- Daphiny Grativol
+- Vinicius André
+- Beatriz Bruno
 
 **Demandante:** [IFSP Campus Guarulhos](https://gru.ifsp.edu.br/)
 
@@ -46,15 +43,9 @@ robots.txt       regras para buscadores
 sitemap.xml      mapa do site
 ```
 
-## Adicionar a foto de um integrante
+## Trocar a foto do grupo
 
-Salve a imagem em `img/` e inclua-a no `.retrato` correspondente, em `index.html`:
-
-```html
-<div class="retrato" data-iniciais="GL">
-  <img src="img/nome.webp" width="600" height="1350" loading="lazy" alt="Foto de Nome">
-</div>
-```
+Salve a nova foto em `img/foto-grupo.webp` (e uma versão menor em `img/foto-grupo-720.webp`, com 720 px de largura). Se a proporção mudar, atualize `width` e `height` da imagem em `index.html`. Os nomes ficam na lista `.nomes`, logo abaixo da foto.
 
 ## Licença
 
