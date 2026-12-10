@@ -8,15 +8,12 @@ O projeto fortalece a relação entre o campus e a comunidade: divulga a institu
 
 ## Integrantes
 
-- Alissa Uehara
-- Fernando Ryuiti Ikeda
-- Gabriel Angeli
-- Gabriel Henrique Araujo dos Santos
-- Guilherme Estevam de Lima
-- Isabelly Victória
-- João Damitto
-- Nicolas Turci Dias
-- Raquel de Oliveira Ferraz
+- Beatriz Bruno Lopes
+- Daniel Marques Brás
+- Daphiny Grativol Garcia
+- Igor Azevedo Vidal
+- Júlia Gomes Amorim de Souza
+- Vinícius André dos Santos Alvares
 
 **Demandante:** [IFSP Campus Guarulhos](https://gru.ifsp.edu.br/)
 
