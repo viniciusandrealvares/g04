@@ -8,12 +8,12 @@ O projeto fortalece a relação entre o campus e a comunidade: divulga a institu
 
 ## Integrantes
 
-- Igor Vidal
-- Júlia Gomes
-- Daniel Marques
-- Daphiny Grativol
-- Vinicius André
-- Beatriz Bruno
+- Beatriz Bruno Lopes
+- Daniel Marques Brás
+- Daphiny Grativol Garcia
+- Igor Azevedo Vidal
+- Júlia Gomes Amorim de Souza
+- Vinícius André dos Santos Alvares
 
 **Demandante:** [IFSP Campus Guarulhos](https://gru.ifsp.edu.br/)
 
